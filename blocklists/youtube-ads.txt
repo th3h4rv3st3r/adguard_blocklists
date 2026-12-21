@@ -1,8 +1,8 @@
 ! Title: YouTube Ads Blocklist
 ! Description: Bloqueia anuncios do YouTube para AdGuard Home
 ! Homepage: https://github.com/th3h4rv3st3r/adguard_blocklists
-! Last modified: 2026-12-20 12:55 UTC
-! Entries: 1465
+! Last modified: 2026-12-21 16:22 UTC
+! Entries: 1466
 ! Expires: 1 day
 !
 ! ── REGRAS CUSTOMIZADAS ────────────────────────────────────
@@ -1450,6 +1450,7 @@ zsexf.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 ||www2.doubleclick.net^
 ||wwwyoutube.com^
 ||youtube-unblocker.com^
+||youtube.112.2o7.net^
 ||youtube.com/embed/$domain=akhbarelyom.com
 ||youtube.com/embed/$domain=icutit.ca|sxyprn.net
 ||youtube.com/embed/*?*&origin=*.filma24.*&widgetid$domain=filma24.*,important
