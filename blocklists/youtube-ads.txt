@@ -1,8 +1,8 @@
 ! Title: YouTube Ads Blocklist
 ! Description: Bloqueia anuncios do YouTube para AdGuard Home
 ! Homepage: https://github.com/th3h4rv3st3r/adguard_blocklists
-! Last modified: 2026-12-23 14:28 UTC
-! Entries: 1472
+! Last modified: 2026-12-24 14:28 UTC
+! Entries: 1476
 ! Expires: 1 day
 !
 ! ── REGRAS CUSTOMIZADAS ────────────────────────────────────
@@ -193,6 +193,7 @@ $xhr,3p,denyallow=mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.li|bytecdntp.com|dood
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=anycodings.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=apkmirror.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=arkadium.com
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=authenticateme.xyz
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=avforums.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=axilesoft.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=blogs.sapib.ca
@@ -332,6 +333,7 @@ $xhr,3p,denyallow=mega.co.nz|mega.nz|libs.baidu.com|ilfcdn.li|bytecdntp.com|dood
 @@||pagead2.googlesyndication.com/pagead/js/r*/show_ads_impl_with_ama_fy2019.js$domain=skmedix.pl
 @@||pagead2.googlesyndication.com/pagead/js/r20180124/r20170110/osd.js$domain=cpu-world.com
 @@||pagead2.googlesyndication.com/pagead/managed/js/*/show_ads_impl$script,domain=battlecats-db.com|game.anymanager.io|games.wkb.jp|sudokugame.org
+@@||pagead2.googlesyndication.com/pagead/managed/js/adsense/$domain=authenticateme.xyz
 @@||pagead2.googlesyndication.com/pagead/managed/js/adsense/*/show_ads_impl_*.js$domain=copyseeker.net
 @@||pagead2.googlesyndication.com/pagead/managed/js/adsense/*/show_ads_impl_*.js$domain=decrypt.day
 @@||pagead2.googlesyndication.com/pagead/managed/js/adsense/*/show_ads_impl_*.js$domain=production-api.androidacy.com
@@ -990,7 +992,7 @@ userupload.*##+js(prevent-fetch, pagead2.googlesyndication.com)
 valueresearchonline.com##.googleadservices
 vebma.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 vicksburgnews.com##+js(prevent-fetch, https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js)
-vidmoly.biz,vidmoly.me,vidmoly.net,vidmoly.to##+js(prevent-fetch, /pagead2\.googlesyndication\.com|doubleclick\.net/)
+vidmoly.org,vidmoly.biz,vidmoly.me,vidmoly.net,vidmoly.to##+js(prevent-fetch, /pagead2\.googlesyndication\.com|doubleclick\.net/)
 vikatan.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 vinstartheme.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 visalist.io##+js(prevent-fetch, pagead2.googlesyndication.com)
@@ -1455,6 +1457,7 @@ zsexf.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 ||workers.dev^$header=x-target-domain:pagead2.googlesyndication.com
 ||www2.doubleclick.net^
 ||wwwyoutube.com^
+||youtube-filmek.eu^
 ||youtube-unblocker.com^
 ||youtube.112.2o7.net^
 ||youtube.com/embed/$domain=akhbarelyom.com
@@ -1477,6 +1480,7 @@ zsexf.com##+js(prevent-fetch, pagead2.googlesyndication.com)
 ||youtubesave.org^
 ||youtubetomp3music.com/static/js/pops-
 ||youtubetoolkit.com/js/adblock-
+||youtubevanced.com^
 ||youtubevanced.tools^
 ||youtubex.top^
 ||ytlarge.com/youtube/*728-90.
